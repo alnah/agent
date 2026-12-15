@@ -9,6 +9,8 @@
       "compat": {
         "supportsStore": false,
         "supportsDeveloperRole": false,
+        "supportsReasoningEffort": true,
+        "thinkingFormat": "openai",
         "maxTokensField": "max_tokens"
       },
       "models": [
@@ -25,7 +27,10 @@
             "xhigh": null,
             "max": null
           },
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "media": {
             "video": true,
             "audio": true
@@ -52,7 +57,10 @@
             "xhigh": null,
             "max": "max"
           },
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "cost": {
             "input": 0.098,
             "output": 0.294,
@@ -60,10 +68,7 @@
             "cacheWrite": 0
           },
           "contextWindow": 1048576,
-          "maxTokens": 65536,
-          "compat": {
-            "thinkingFormat": "deepseek"
-          }
+          "maxTokens": 393216
         }
       ]
     }
