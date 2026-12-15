@@ -92,6 +92,29 @@
           },
           "contextWindow": 1048576,
           "maxTokens": 131072
+        },
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro",
+          "name": "Kimi K3.1 Pro",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": null,
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": "max"
+          },
+          "input": ["text", "image"],
+          "cost": {
+            "input": 1.9,
+            "output": 9.5,
+            "cacheRead": 0.19,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 943718
         }
       ]
     }
