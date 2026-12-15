@@ -20,12 +20,12 @@
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
-            "minimal": null,
-            "low": null,
-            "medium": null,
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
             "high": "high",
-            "xhigh": null,
-            "max": null
+            "xhigh": "xhigh",
+            "max": "max"
           },
           "input": [
             "text",
@@ -50,11 +50,11 @@
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
-            "minimal": null,
-            "low": null,
-            "medium": null,
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
             "high": "high",
-            "xhigh": null,
+            "xhigh": "xhigh",
             "max": "max"
           },
           "input": [
@@ -76,14 +76,17 @@
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
-            "minimal": null,
-            "low": null,
-            "medium": null,
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
             "high": "high",
-            "xhigh": null,
+            "xhigh": "xhigh",
             "max": "max"
           },
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "cost": {
             "input": 0.834,
             "output": 2.501,
@@ -99,14 +102,17 @@
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
-            "minimal": null,
-            "low": null,
-            "medium": null,
+            "minimal": "minimal",
+            "low": "low",
+            "medium": "medium",
             "high": "high",
-            "xhigh": null,
+            "xhigh": "xhigh",
             "max": "max"
           },
-          "input": ["text", "image"],
+          "input": [
+            "text",
+            "image"
+          ],
           "cost": {
             "input": 1.9,
             "output": 9.5,
