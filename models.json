@@ -69,6 +69,29 @@
           },
           "contextWindow": 1048576,
           "maxTokens": 393216
+        },
+        {
+          "id": "tencent/Hy4",
+          "name": "Hy4",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": null,
+            "low": null,
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": "max"
+          },
+          "input": ["text", "image"],
+          "cost": {
+            "input": 0.834,
+            "output": 2.501,
+            "cacheRead": 0.042,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1048576,
+          "maxTokens": 131072
         }
       ]
     }
