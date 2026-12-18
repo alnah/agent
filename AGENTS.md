@@ -9,6 +9,10 @@
 - Code in: English, comments included.
 - Translate in: required language.
 
+## UI
+
+- UI: Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
+
 ## Tools Verify
 
 - Verify: never say a tool is missing, always check with `<tool> --help|version`; if missing, always say which tool is missing, why it blocks.
